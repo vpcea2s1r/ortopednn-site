@@ -17,9 +17,9 @@ collections:
     preview_path: blog/{{slug}}
     fields:
       - { label: Заголовок, name: title, widget: string }
-      - { label: Описание, name: description, widget: string }
+      - { label: Описание, name: desc, widget: string }
       - { label: Slug, name: slug, hint: 'Часть URL (например: vybor-zubnogo-proteza)', pattern: ['^[a-z0-9-]+$', 'Только латиница, цифры и дефисы'] }
-      - { label: Категория, name: category, widget: select, options: [protezirovanie, implanty, lechenie, gospitalizaciya, obzory, uhod, stomatologiya] }
+      - { label: Категория, name: category, widget: select, options: [koronki, semnye-protezy, byugelnye-protezy, mosty, implanty, diagnostika, parodontologiya, lechenie, ai, vnchs, privychki-i-zdorove] }
       - { label: Дата, name: date, widget: datetime, format: YYYY-MM-DD }
       - { label: Изображение, name: image, widget: image, required: false }
       - { label: Содержание, name: body, widget: markdown }
