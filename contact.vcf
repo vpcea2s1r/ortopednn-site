@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Никитина;Марина;Георгиевна;;
+FN:Никитина Марина Георгиевна
+TITLE:Стоматолог-ортопед
+TEL;TYPE=CELL,VOICE:+79202537317
+ADR;TYPE=WORK:;;ул. Октябрьской Революции, д. 43;Нижний Новгород;;603000;Россия
+GEO:56.292778;43.141389
+URL:https://ortopednn.ru/
+NOTE:Стоматолог-ортопед, протезирование зубов. Telegram: @nikitina_ortoped
+END:VCARD
